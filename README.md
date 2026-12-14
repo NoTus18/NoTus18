@@ -18,10 +18,5 @@ for comparing processing steps.
 
 `Python` `pandas` `FastAPI` `React`
 
-**[VoteXI](https://github.com/NoTus18/votexi-public)** (side project, early stage)
-Football app where users vote on a consensus outcome of each game.
-
-`FastAPI` `PostgreSQL`
-
 ### Contact
 [LinkedIn](https://www.linkedin.com/in/j-f-sacramento) · [sacramentofilipe@gmail.com](mailto:sacramentofilipe@gmail.com)
